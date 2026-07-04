@@ -1,0 +1,6 @@
+Test,Variable,Statistic,P_value,Result,Slope_per_decade
+Mann-Kendall,AOD,τ=-0.5493,0.0,decreasing,-0.0982
+Mann-Kendall,SSRD,τ=0.3493,0.0,increasing,9.923
+Pearson Corr (anomalies),AOD anom vs SSRD anom,r=0.0319,0.729359,positive but non-significant,
+Spearman Corr (anomalies),AOD anom vs SSRD anom,ρ=0.0132,0.886496,positive but non-significant,
+Partial Corr (ctrl cloud),AOD anom vs SSRD anom,r_partial=0.029,0.753056,Controlling for cloud cover removes shared monsoon confound,

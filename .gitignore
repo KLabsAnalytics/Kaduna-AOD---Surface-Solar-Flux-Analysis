@@ -37,11 +37,11 @@ data/raw/
 
 # ─────────────────────────────────────────────────────────
 # Outputs
-# figures/ is tracked so Streamlit Cloud can display them
-# without needing to re-run the pipelines
+# figures/ and tables/ are tracked — needed by Streamlit Cloud
+# to display charts and metrics without re-running pipelines.
+# Only large binary model artifacts are ignored.
 # ─────────────────────────────────────────────────────────
 outputs/models/
-outputs/tables/
 
 # ─────────────────────────────────────────────────────────
 # OS

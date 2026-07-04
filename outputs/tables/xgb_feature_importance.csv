@@ -1,0 +1,14 @@
+feature,importance
+cds_r_925hPa,0.7936489
+sin_month,0.08902647
+ads_relative_humidity_pct,0.052362535
+cds_cc_925hPa,0.032097086
+cos_month,0.008866635
+ads_temperature_K,0.0074321963
+ads_aermr06_dust_bin3,0.0069457684
+ads_aermr04_dust_bin1,0.0038033365
+cds_q_925hPa,0.00291823
+aod550,0.0012188547
+cds_u_925hPa,0.0008681136
+cds_v_925hPa,0.00061216654
+ads_aermr05_dust_bin2,0.00019963771
